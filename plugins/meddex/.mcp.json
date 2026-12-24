@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meddex": {
+      "type": "http",
+      "url": "https://meddex.my/mcp"
+    }
+  }
+}

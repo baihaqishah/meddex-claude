@@ -1,0 +1,18 @@
+{
+  "name": "meddex",
+  "version": "1.0.0",
+  "description": "Make 3D models, animation, video, voices, music and films from a description, with your MedDex account.",
+  "author": {
+    "name": "MedDex EdTech Venture",
+    "url": "https://meddex.my"
+  },
+  "homepage": "https://meddex.my",
+  "keywords": [
+    "3d",
+    "animation",
+    "video",
+    "voice",
+    "music",
+    "film"
+  ]
+}

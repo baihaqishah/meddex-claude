@@ -1,0 +1,28 @@
+{
+  "name": "meddex",
+  "owner": {
+    "name": "MedDex EdTech Venture",
+    "url": "https://meddex.my"
+  },
+  "metadata": {
+    "description": "MedDex for Claude",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "meddex",
+      "source": "./plugins/meddex",
+      "description": "Make 3D models, animation, video, voices, music and films from a description, with your MedDex account.",
+      "version": "1.0.0",
+      "homepage": "https://meddex.my",
+      "keywords": [
+        "3d",
+        "animation",
+        "video",
+        "voice",
+        "music",
+        "film"
+      ]
+    }
+  ]
+}
