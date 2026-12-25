@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "MedDex for Claude",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "meddex",
       "source": "./plugins/meddex",
-      "description": "Make 3D models, animation, video, voices, music and films from a description, with your MedDex account.",
-      "version": "1.0.0",
+      "description": "Make 3D models, animation, video, voices, music and whole films from a sentence, a picture or a clip, with your MedDex account.",
+      "version": "1.1.0",
       "homepage": "https://meddex.my",
       "keywords": [
         "3d",
