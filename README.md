@@ -24,6 +24,7 @@ Then run `/mcp`, choose meddex and sign in.
 - Animate that mouse walking through a giant kitchen for 4 seconds.
 - Make a short film about a little robot who finds a flower in the rain.
 - Make a film with the character in this picture.
+- Make a promo for my coffee shop, with a real-looking person and animation in it.
 
 ## What it does
 
